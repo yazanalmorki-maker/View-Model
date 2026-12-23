@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "handview",
+  "version": "1.0.0",
+  "name": "HandView",
+  "description": "Separate viewmodel settings for main hand and offhand.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.handview.HandView"] },
+  "mixins": ["handview.mixins.json"],
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "1.20.1", "fabric-api": "*", "java": ">=17" }
+}
